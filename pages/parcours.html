@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bechir | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/traduction.js" defer></script>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a href="../index.html" class="logo">Bechir</a>
+      <nav class="navbar" id="navbar">
+        <a href="../index.html" data-i18n="nav_home">Accueil</a>
+        <a href="../pages/parcours.html" data-i18n="nav_education">Parcours</a>
+        <a href="../pages/competences.html" data-i18n="nav_skills">Compétences</a>
+        <a href="../pages/experience.html" data-i18n="nav_events">Expérience</a>
+        <a href="../evenement/passion.html" data-i18n="nav_interests">Passions</a>
+        <a href="../evenement/quiz.html" data-i18n="nav_quiz">Quiz</a>
+        <a href="../evenement/contact.html" data-i18n="nav_contact">Contact</a>
+        <a href="../evenement/temoignage.html"  data-i18n="nav_testimonial"
+          >Témoignage IIT</a
+        >
+        <button class="nav_close" id="nav-close" aria-label="Fermer le menu">
+          <i class="ri-close-large-line"></i>
+        </button>
+      </nav>
+      <div class="language-switch">
+        <button type="button" id="lang-fr">FR</button>
+        <button type="button" id="lang-en">EN</button>
+      </div>
+      <button class="nav_toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </header>
+    <main>
+      <section class="qualification section" id="qualification">
+        <h1 class="section_title" data-i18n="qualification_title">
+          Mon Parcours Académique
+        </h1>
+
+        <h2 class="section_subtitle" data-i18n="qualification_subtitle">
+          Diplômes & Formations
+        </h2>
+
+        <div class="qualification_container">
+          <!-- Diplôme 1 : Cycle Ingénieur -->
+          <div class="qualification_data">
+            <div class="qualification_content">
+              <h3 class="qualification_title" data-i18n="degree_1">
+                Cycle Ingénieur en Génie Informatique
+              </h3>
+
+              <span class="qualification_subtitle" data-i18n="school_1">
+                Institut International de Technologie (IIT) - Sfax
+              </span>
+
+              <div class="qualification_calendar">
+                <i class="ri-calendar-line"></i>
+                <span data-i18n="date_1">2026 - Présent</span>
+              </div>
+            </div>
+
+            <div class="qualification_rounder"></div>
+            <div class="qualification_line"></div>
+          </div>
+
+          <!-- Diplôme 2 : Licence -->
+          <div class="qualification_data">
+            <div class="qualification_content">
+              <h3 class="qualification_title" data-i18n="degree_2">
+                Licence en Sciences Informatiques
+              </h3>
+
+              <span class="qualification_subtitle" data-i18n="school_2">
+                Institut Supérieur d'Informatique et de Multimédia de Sfax
+                (ISIMS)
+              </span>
+
+              <div class="qualification_calendar">
+                <i class="ri-calendar-line"></i>
+                <span data-i18n="date_2">2023 - 2026</span>
+              </div>
+            </div>
+
+            <div class="qualification_rounder"></div>
+            <div class="qualification_line"></div>
+          </div>
+
+          <!-- Diplôme 3 : Baccalauréat -->
+          <div class="qualification_data">
+            <div class="qualification_content">
+              <h3 class="qualification_title" data-i18n="degree_3">
+                Baccalauréat en Mathématiques
+              </h3>
+
+              <span class="qualification_subtitle" data-i18n="school_3">
+                Lycée Secondaire Mongi Slim
+              </span>
+
+              <div class="qualification_calendar">
+                <i class="ri-calendar-line"></i>
+                <span data-i18n="date_3">2023</span>
+              </div>
+            </div>
+
+            <div class="qualification_rounder"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

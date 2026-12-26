@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bechir | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/traduction.js" defer></script>
+    <script src="../js/animations.js" defer></script>
+
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a href="../index.html" class="logo">Bechir</a>
+      <nav class="navbar" id="navbar">
+        <a href="../index.html" data-i18n="nav_home">Accueil</a>
+        <a href="../pages/parcours.html" data-i18n="nav_education">Parcours</a>
+        <a href="../pages/competences.html" data-i18n="nav_skills">Compétences</a>
+        <a href="../pages/experience.html" data-i18n="nav_events">Expérience</a>
+        <a href="../evenement/passion.html" data-i18n="nav_interests">Passions</a>
+        <a href="../evenement/quiz.html" data-i18n="nav_quiz">Quiz</a>
+        <a href="../evenement/contact.html" data-i18n="nav_contact">Contact</a>
+        <a href="../evenement/temoignage.html"  data-i18n="nav_testimonial"
+          >Témoignage IIT</a
+        >
+        <button class="nav_close" id="nav-close" aria-label="Fermer le menu">
+          <i class="ri-close-large-line"></i>
+        </button>
+      </nav>
+      <div class="language-switch">
+        <button type="button" id="lang-fr">FR</button>
+        <button type="button" id="lang-en">EN</button>
+      </div>
+      <button class="nav_toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </header>
+    <main>
+    <section class="experience section" id="experience">
+
+        <h1 class="section_title" data-i18n="experience_title">
+            Stages & Expériences Professionnelles
+        </h1>
+
+        <h2 class="section_subtitle" data-i18n="experience_subtitle">
+            Mon parcours professionnel
+        </h2>
+
+        <div class="experience_container">
+
+            <!-- PFE 2026 -->
+            <article class="experience_card">
+
+                <div class="experience_top">
+                    <i class="ri-brain-line experience_icon"></i>
+                    <span class="experience_date">2026</span>
+                </div>
+
+                <h3 class="experience_title" data-i18n="experience_1_title">
+                    Projet de Fin d'Études — Système prédictif d'incidents
+                </h3>
+
+                <h4 class="experience_company">
+                    Sofrecom Tunisie — Orange
+                </h4>
+
+                <p class="experience_duration" data-i18n="experience_1_duration">
+                    Projet de fin d'études · 2026
+                </p>
+
+                <p class="experience_description" data-i18n="experience_1_desc">
+                    Développement d'une plateforme de supervision et de
+                    prédiction des incidents Home Gateway à l'aide de
+                    CatBoost et LSTM. Utilisation de FastAPI, React,
+                    TimescaleDB, Docker et Grafana.
+                </p>
+
+                <div class="experience_tags">
+                    <span>Python</span>
+                    <span>CatBoost</span>
+                    <span>LSTM</span>
+                    <span>FastAPI</span>
+                    <span>React</span>
+                    <span>Docker</span>
+                    <span>Grafana</span>
+                </div>
+
+            </article>
+
+            <!-- Stage 2025 -->
+            <article class="experience_card">
+
+                <div class="experience_top">
+                    <i class="ri-code-box-line experience_icon"></i>
+                    <span class="experience_date">2025</span>
+                </div>
+
+                <h3 class="experience_title" data-i18n="experience_2_title">
+                    Stage Full Stack — Application Home Gateway
+                </h3>
+
+                <h4 class="experience_company">
+                    Sofrecom Tunisie — Orange
+                </h4>
+
+                <p class="experience_duration" data-i18n="experience_2_duration">
+                    Juillet – Août 2025 · 2 mois
+                </p>
+
+                <p class="experience_description" data-i18n="experience_2_desc">
+                    Développement d'une application MERN avec API REST,
+                    gestion MongoDB, tableau de bord en temps réel et
+                    lecture de codes-barres. Découverte d'OpenWrt,
+                    TR-069 et TR-369.
+                </p>
+
+                <div class="experience_tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>Express.js</span>
+                    <span>MongoDB</span>
+                    <span>GitLab</span>
+                    <span>OpenWrt</span>
+                </div>
+
+            </article>
+
+            <!-- Stage 2024 -->
+            <article class="experience_card">
+
+                <div class="experience_top">
+                    <i class="ri-server-line experience_icon"></i>
+                    <span class="experience_date">2024</span>
+                </div>
+
+                <h3 class="experience_title" data-i18n="experience_3_title">
+                    Stage d'initiation — Informatique & Systèmes
+                </h3>
+
+                <h4 class="experience_company">
+                    Sofrecom Tunisie — Orange
+                </h4>
+
+                <p class="experience_duration" data-i18n="experience_3_duration">
+                    Juillet 2024 · 1 mois
+                </p>
+
+                <p class="experience_description" data-i18n="experience_3_desc">
+                    Découverte de l'administration informatique,
+                    utilisation de SCCM, Active Directory et SQL Server,
+                    déploiement d'applications et intégration de postes
+                    dans un domaine Windows.
+                </p>
+
+                <div class="experience_tags">
+                    <span>SCCM</span>
+                    <span>Active Directory</span>
+                    <span>SQL Server</span>
+                    <span>Windows Server</span>
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+</main>
+</body>
+</html>

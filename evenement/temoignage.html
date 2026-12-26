@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bechir | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/traduction.js" defer></script>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a href="../index.html" class="logo">Bechir</a>
+      <nav class="navbar" id="navbar">
+        <a href="../index.html" data-i18n="nav_home">Accueil</a>
+        <a href="../pages/parcours.html" data-i18n="nav_education">Parcours</a>
+        <a href="../pages/competences.html" data-i18n="nav_skills">Compétences</a>
+        <a href="../pages/experience.html" data-i18n="nav_events">Expérience</a>
+        <a href="../evenement/passion.html" data-i18n="nav_interests">Passions</a>
+        <a href="../evenement/quiz.html" data-i18n="nav_quiz">Quiz</a>
+        <a href="../evenement/contact.html" data-i18n="nav_contact">Contact</a>
+        <a href="../evenement/temoignage.html"  data-i18n="nav_testimonial"
+          >Témoignage IIT</a
+        >
+        <button class="nav_close" id="nav-close" aria-label="Fermer le menu">
+          <i class="ri-close-large-line"></i>
+        </button>
+      </nav>
+      <div class="language-switch">
+        <button type="button" id="lang-fr">FR</button>
+        <button type="button" id="lang-en">EN</button>
+      </div>
+      <button class="nav_toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </header>
+    
+    <main class="testimonial section">
+      <h1 class="section_title" data-i18n="testimonial_title">
+        Mon témoignage
+      </h1>
+
+      <h2 class="section_subtitle" data-i18n="testimonial_subtitle">
+        Mon expérience à l'IIT
+      </h2>
+
+      <div class="testimonial_container container">
+        <div class="testimonial_content">
+          <div class="testimonial_icon">
+            <i class="ri-double-quotes-l"></i>
+          </div>
+          <p class="testimonial_descritpion" data-i18n="testimonial_description">
+            Mon expérience à l'Institut International de Technologie (IIT)
+            est jusqu'à présent très positive. Actuellement en première année
+            du cycle ingénieur en Génie Informatique, je découvre de nouvelles
+            connaissances et approfondis progressivement mes compétences
+            dans différents domaines de l'informatique.
+
+            J'apprécie particulièrement l'aspect pratique de la formation
+            ainsi que les opportunités d'apprentissage et de découverte
+            de nouvelles technologies.
+
+            Je suis motivé à poursuivre ce parcours, à relever de nouveaux
+            défis et à continuer de développer mes compétences afin
+            d'atteindre mes objectifs professionnels.
+          </p>
+          <div class="testimonial_icon">
+            <i class="ri-double-quotes-l"></i>
+          </div>
+          <div class="testimonial_author">
+            <h3 data-i18n="testimonial_author">Bechir Najjar</h3>
+            <span data-i18n="testimonial_role">
+              Étudiant en 1ère année Génie Informatique – IIT
+            </span>
+          </div>
+        </div>
+
+        <div class="testimonial_image">
+          <img
+            src="../interaction/assets/icons/IIT logo.png"
+            alt="Institut International de Technologie"
+          />
+        </div>
+      </div>
+    </main>
+</body>
+</html>

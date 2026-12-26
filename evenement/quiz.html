@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bechir | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/traduction.js" defer></script>
+    <script src="../js/quiz.js" defer></script>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a href="../index.html" class="logo">Bechir</a>
+      <nav class="navbar" id="navbar">
+        <a href="../index.html" data-i18n="nav_home">Accueil</a>
+        <a href="../pages/parcours.html" data-i18n="nav_education">Parcours</a>
+        <a href="../pages/competences.html" data-i18n="nav_skills">Compétences</a>
+        <a href="../pages/experience.html" data-i18n="nav_events">Expérience</a>
+        <a href="../evenement/passion.html" data-i18n="nav_interests">Passions</a>
+        <a href="../evenement/quiz.html" data-i18n="nav_quiz">Quiz</a>
+        <a href="../evenement/contact.html" data-i18n="nav_contact">Contact</a>
+        <a href="../evenement/temoignage.html"  data-i18n="nav_testimonial"
+          >Témoignage IIT</a
+        >
+        <button class="nav_close" id="nav-close" aria-label="Fermer le menu">
+          <i class="ri-close-large-line"></i>
+        </button>
+      </nav>
+      <div class="language-switch">
+        <button type="button" id="lang-fr">FR</button>
+        <button type="button" id="lang-en">EN</button>
+      </div>
+      <button class="nav_toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </header>
+    <main>
+      <section class="quiz section">
+        <h1 class="section_title" data-i18n="quiz_title">Quiz Informatique</h1>
+
+        <h2 class="section_subtitle" data-i18n="quiz_subtitle">
+          Testez vos connaissances en informatique
+        </h2>
+
+        <form id="quiz-form" class="quiz_container">
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q1">
+              1. Quel langage structure une page Web ?
+            </legend>
+            <label><input type="radio" name="q1" value="a" /> Python</label>
+            <label><input type="radio" name="q1" value="b" /> HTML</label>
+            <label><input type="radio" name="q1" value="c" /> SQL</label>
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q2">
+              2. Quel langage est principalement utilisé pour le style d'une
+              page Web ?
+            </legend>
+            <label><input type="radio" name="q2" value="a" /> CSS</label>
+            <label><input type="radio" name="q2" value="b" /> C</label>
+            <label><input type="radio" name="q2" value="c" /> Java</label>
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q3">
+              3. Quelle structure permet de répéter des instructions ?
+            </legend>
+            <label><input type="radio" name="q3" value="a" /> Condition</label>
+            <label><input type="radio" name="q3" value="b" /> Boucle</label>
+            <label><input type="radio" name="q3" value="c" /> Variable</label>
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q4">
+              4. Quel langage est couramment utilisé pour interroger une base de
+              données relationnelle ?
+            </legend>
+            <label><input type="radio" name="q4" value="a" /> SQL</label>
+            <label><input type="radio" name="q4" value="b" /> HTML</label>
+            <label><input type="radio" name="q4" value="c" /> CSS</label>
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q5">5. Que signifie API ?</legend>
+            <label
+              ><input type="radio" name="q5" value="a" /> Application
+              Programming Interface</label
+            >
+            <label
+              ><input type="radio" name="q5" value="b" /> Advanced Python
+              Instruction</label
+            >
+            <label
+              ><input type="radio" name="q5" value="c" /> Automatic Program
+              Internet</label
+            >
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q6">
+              6. Quel protocole attribue automatiquement une adresse IP à un
+              appareil ?
+            </legend>
+            <label><input type="radio" name="q6" value="a" /> HTTP</label>
+            <label><input type="radio" name="q6" value="b" /> DHCP</label>
+            <label><input type="radio" name="q6" value="c" /> FTP</label>
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q7">
+              7. Quel système est un système d'exploitation libre et open source
+              ?
+            </legend>
+            <label><input type="radio" name="q7" value="a" /> Linux</label>
+            <label
+              ><input type="radio" name="q7" value="b" /> Microsoft Word</label
+            >
+            <label><input type="radio" name="q7" value="c" /> Photoshop</label>
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q8">
+              8. À quoi sert principalement Docker ?
+            </legend>
+            <label
+              ><input type="radio" name="q8" value="a" /> Créer des
+              conteneurs</label
+            >
+            <label
+              ><input type="radio" name="q8" value="b" /> Modifier des
+              images</label
+            >
+            <label
+              ><input type="radio" name="q8" value="c" /> Écrire des
+              documents</label
+            >
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q9">
+              9. Quel domaine permet à un modèle d'apprendre à partir de données
+              ?
+            </legend>
+            <label
+              ><input type="radio" name="q9" value="a" /> Machine
+              Learning</label
+            >
+            <label><input type="radio" name="q9" value="b" /> HTML</label>
+            <label
+              ><input type="radio" name="q9" value="c" /> Administration réseau
+              uniquement</label
+            >
+          </fieldset>
+
+          <fieldset class="quiz_question-card">
+            <legend data-i18n="q10">
+              10. Quel outil permet de suivre les versions du code source ?
+            </legend>
+            <label><input type="radio" name="q10" value="a" /> Git</label>
+            <label><input type="radio" name="q10" value="b" /> Docker</label>
+            <label><input type="radio" name="q10" value="c" /> MySQL</label>
+          </fieldset>
+
+          <button
+            type="submit"
+            id="quiz-submit"
+            class="quiz_button"
+            data-i18n="quiz_submit"
+          >
+            Valider mes réponses
+          </button>
+        </form>
+
+        <div id="quiz-result" class="quiz_result-box" hidden>
+          <h2 id="quiz-score"></h2>
+          <div id="quiz-corrections"></div>
+          <button
+            type="button"
+            id="quiz-retry"
+            class="quiz_button"
+            data-i18n="quiz_retry"
+          >
+            Recommencer
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

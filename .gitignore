@@ -1,0 +1,12 @@
+# Rapport universitaire
+rapport/
+
+# Notes personnelles
+guide.txt
+
+# Configuration de l'éditeur
+.vscode/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
